@@ -166,5 +166,37 @@
     "summary": "A browser Minecraft listing provided by WASM Arcade.",
     "status": "landing-reviewed",
     "note": "The hosting page was inspected; copyright permissions and full gameplay were not audited."
+  },
+  {
+    "name": "WARSHIP WORKSHOP",
+    "url": "https://antgames.ai/play/warship-workshop/#play",
+    "genre": "RPG & Strategy",
+    "summary": "Free 3D spaceship builder and space auto-battler in the browser with 289 parts in 41 kinds, 30 hulls across six classes, and a 1,000-rank online ladder.",
+    "status": "unverified",
+    "note": "Submitted by the Ant Games team. Original closed-source browser game developed with Claude Code AI assistance; free, no pay to win, no sign-up."
+  },
+  {
+    "name": "BRIDGE STRESS TEST",
+    "url": "https://antgames.ai/play/bridge-stress-test/",
+    "genre": "Sandbox",
+    "summary": "Physics train bridge-building simulation across 60 railway levels with live compression/tension stress colours, slow-motion collapse replays, sandbox, daily level, and editor.",
+    "status": "unverified",
+    "note": "Submitted by the Ant Games team. Original closed-source browser game developed with Claude Code AI assistance; free, no pay to win, no sign-up."
+  },
+  {
+    "name": "SCARECROW SMASHER",
+    "url": "https://antgames.ai/play/scarecrow-smasher/",
+    "genre": "Action & Adventure",
+    "summary": "Movement-only iron-ball arena brawler in the browser: clear 8 waves and the Scarecrow King across 10 nights with 26 base cards and permanent upgrades.",
+    "status": "unverified",
+    "note": "Submitted by the Ant Games team. Original closed-source browser game developed with Claude Code AI assistance; free, no pay to win, no sign-up."
+  },
+  {
+    "name": "STAR AGAINST THE DARK",
+    "url": "https://antgames.ai/play/star-against-the-dark/",
+    "genre": "Action & Adventure",
+    "summary": "Space survivor-like roguelite where orbiting worlds are your weapons and alignments fire beams across 5 epochs and 5 bosses, with daily run and endless mode.",
+    "status": "unverified",
+    "note": "Submitted by the Ant Games team. Original closed-source browser game developed with Claude Code AI assistance; free, no pay to win, no sign-up."
   }
 ]
