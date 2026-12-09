@@ -12,7 +12,7 @@ verification: "confirmed"
 useCases: ["Create programmatic launch videos and animated visual sequences", "Generate kinetic typography and branded motion concepts using coding agents", "Prototype reusable motion-design patterns"]
 capabilities: ["Provides a library of focused agent skills for code-generated motion graphics", "Organizes animation tasks into reusable workflows", "Supports code-first motion work with compatible coding agents"]
 requirements: ["A compatible AI coding agent and development environment", "Review the README for any render engine, browser, or media-tool dependencies"]
-limitations: ["Separate from the Motion Skills and Motion Graphics B-roll projects already in this catalog", "Skill instructions do not themselves render footage or guarantee production quality", "The exact repository used by the original generic social-media label was not established"]
+limitations: ["Separate from the Motion Skills and Motion Graphics B-roll projects already in this catalog", "Skill instructions do not themselves render footage or guarantee production quality"]
 ---
 
 ## Overview
@@ -21,6 +21,6 @@ limitations: ["Separate from the Motion Skills and Motion Graphics B-roll projec
 
 **Use cases:** kinetic typography, promotional animations, product demos, and repeatable motion-design patterns.
 
-**Distinction:** This is **not** the same as [Motion Skills](https://github.com/iart-ai/motion-skills) or [Motion Graphics B-roll](https://github.com/Barty-Bart/motion-graphics), which are separate maintained projects. It is independently verified as a relevant project, not definitively attributed to the ambiguous “Motion Graphics” label in a social-media slide.
+**Distinction:** This is **not** the same as [Motion Skills](https://github.com/iart-ai/motion-skills) or [Motion Graphics B-roll](https://github.com/Barty-Bart/motion-graphics), which are separate maintained projects. A subsequent social-media screenshot explicitly identified `charlie947/motion-graphics-skills`, resolving the previously ambiguous project label.
 
 **Considerations:** Motion design still needs visual review, and rendering depends on local tools and installed skills. Review repository scripts and permissions before use.
