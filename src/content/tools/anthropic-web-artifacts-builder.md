@@ -3,7 +3,7 @@ name: "Anthropic Web Artifacts Builder"
 summary: "An Anthropic agent skill for building rich interactive HTML artifacts from React, TypeScript, Tailwind and UI components."
 category: "Developer Tools"
 url: "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder"
-repository: "https://github.com/anthropics/skills"
+repository: "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder"
 tags: ["Anthropic","Agent Skill","React","TypeScript","HTML artifacts"]
 resourceType: "Agent Skill"
 aiInvolvement: "AI ecosystem"

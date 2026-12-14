@@ -3,7 +3,7 @@ name: "Anthropic Skill Creator"
 summary: "An Anthropic-maintained skill for creating, evaluating, iterating, and improving custom agent skills."
 category: "Developer Tools"
 url: "https://github.com/anthropics/skills/tree/main/skills/skill-creator"
-repository: "https://github.com/anthropics/skills"
+repository: "https://github.com/anthropics/skills/tree/main/skills/skill-creator"
 tags: ["Skills", "Claude", "Evaluation", "Agent workflow"]
 resourceType: "Agent Skill"
 aiInvolvement: "AI ecosystem"
