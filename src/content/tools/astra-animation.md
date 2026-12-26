@@ -1,7 +1,7 @@
 ---
 name: "Astra Animation"
 summary: "Agent skill for cinematic 3D films with continuous camera direction, beat-synchronized movement, original audio and render verification."
-category: "Video & Animation"
+category: "Media & Creative"
 resourceType: "Agent Skill"
 aiInvolvement: "Core AI"
 url: "https://github.com/systoai-design/astra-animation"
