@@ -166,5 +166,37 @@
     "summary": "A browser Minecraft listing provided by WASM Arcade.",
     "status": "landing-reviewed",
     "note": "The hosting page was inspected; copyright permissions and full gameplay were not audited."
+  },
+  {
+    "name": "WARSHIP WORKSHOP",
+    "url": "https://antgames.ai/play/warship-workshop/#play",
+    "genre": "RPG & Strategy",
+    "summary": "Browser spaceship builder and space auto-battler, as described by its submitter.",
+    "status": "unverified",
+    "note": "Submitted by Ant Games in PR #31. Game features and rights have not been independently reviewed."
+  },
+  {
+    "name": "BRIDGE STRESS TEST",
+    "url": "https://antgames.ai/play/bridge-stress-test/",
+    "genre": "Sandbox",
+    "summary": "Browser-based train bridge-building and stress simulation, as described by its submitter.",
+    "status": "unverified",
+    "note": "Submitted by Ant Games in PR #31. Gameplay and claims have not been independently reviewed."
+  },
+  {
+    "name": "SCARECROW SMASHER",
+    "url": "https://antgames.ai/play/scarecrow-smasher/",
+    "genre": "Action & Adventure",
+    "summary": "Browser arena brawler, as described by its submitter.",
+    "status": "unverified",
+    "note": "Submitted by Ant Games in PR #31. Gameplay and claims have not been independently reviewed."
+  },
+  {
+    "name": "STAR AGAINST THE DARK",
+    "url": "https://antgames.ai/play/star-against-the-dark/",
+    "genre": "Action & Adventure",
+    "summary": "Browser space survivor-like roguelite, as described by its submitter.",
+    "status": "unverified",
+    "note": "Submitted by Ant Games in PR #31. Gameplay and claims have not been independently reviewed."
   }
 ]
