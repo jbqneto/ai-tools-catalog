@@ -1,7 +1,7 @@
 ---
 name: "Odysseus"
 summary: "Visual style reference gallery and agent skill with prompts and motion plans for thousands of animation and image aesthetics."
-category: "Design & Inspiration"
+category: "Media & Creative"
 resourceType: "Agent Skill"
 aiInvolvement: "Core AI"
 url: "https://github.com/shihaanhussain/odysseus"
