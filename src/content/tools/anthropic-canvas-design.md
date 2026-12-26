@@ -3,7 +3,7 @@ name: "Anthropic Canvas Design"
 summary: "An Anthropic agent skill that develops an aesthetic concept and produces static graphic designs as PNG or PDF documents."
 category: "Media & Creative"
 url: "https://github.com/anthropics/skills/tree/main/skills/canvas-design"
-repository: "https://github.com/anthropics/skills"
+repository: "https://github.com/anthropics/skills/tree/main/skills/canvas-design"
 tags: ["Anthropic","Agent Skill","Posters","Graphics","PNG","PDF"]
 resourceType: "Agent Skill"
 aiInvolvement: "AI ecosystem"

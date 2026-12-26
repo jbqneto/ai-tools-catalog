@@ -18,3 +18,5 @@ The Remotion team publishes task-focused Agent Skills such as best practices, pr
 **Use cases:** structured React video projects, render automation, subtitle workflows, and maintaining consistent Remotion coding conventions.
 
 **Caveats:** using the skills does not replace a working Remotion installation. Review Remotion's separate licensing and project requirements before commercial use. [Official documentation](https://www.remotion.dev/docs/ai/skills).
+
+The [Elements workflow](https://www.remotion.dev/docs/elements/using) also documents `/remotion-elements` to discover and incorporate reusable video components from participating libraries. Registry-specific skills such as Remocn complement these official framework instructions. Review component dependencies and licensing before installing them.

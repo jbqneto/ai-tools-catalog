@@ -107,7 +107,7 @@ Create a 30-second product animation for [APP_NAME]...
 ````
 
 Supported `kind` values: `prompt`, `workflow`.
-Supported `category` values: `App Promotion`, `Motion Design`, `Video Production`, `Video Editing`.
+Supported `category` values: `App Promotion`, `Motion Design`, `Video Production`, `Video Editing`, `Agent Skills`, `Game Development`.
 
 - Use **English** everywhere.
 - Rewrite and adapt ideas in your own words; do not copy whole articles or creators' text without permission.

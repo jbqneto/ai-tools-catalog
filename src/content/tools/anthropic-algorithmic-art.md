@@ -3,7 +3,7 @@ name: "Anthropic Algorithmic Art"
 summary: "An Anthropic agent skill for creating interactive p5.js generative art through seeded randomness and adjustable parameters."
 category: "Media & Creative"
 url: "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art"
-repository: "https://github.com/anthropics/skills"
+repository: "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art"
 tags: ["Anthropic","Agent Skill","p5.js","Generative art","Interactive"]
 resourceType: "Agent Skill"
 aiInvolvement: "AI ecosystem"
