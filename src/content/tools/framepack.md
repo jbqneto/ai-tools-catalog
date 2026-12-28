@@ -2,7 +2,7 @@
 name: "FramePack"
 summary: "Video diffusion project focused on reducing memory requirements for image-to-video generation."
 category: "Media & Creative"
-resourceType: "AI Model"
+resourceType: "Library / Framework"
 aiInvolvement: "Core AI"
 url: "https://github.com/lllyasviel/FramePack"
 repository: "https://github.com/lllyasviel/FramePack"
