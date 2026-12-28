@@ -2,7 +2,7 @@
 name: "Practical-RIFE"
 summary: "Practical video frame interpolation toolkit based on RIFE models."
 category: "Media & Creative"
-resourceType: "Developer Tool"
+resourceType: "CLI / Developer Tool"
 aiInvolvement: "Core AI"
 url: "https://github.com/hzwer/Practical-RIFE"
 repository: "https://github.com/hzwer/Practical-RIFE"
