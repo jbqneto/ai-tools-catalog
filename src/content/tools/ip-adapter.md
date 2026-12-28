@@ -2,7 +2,7 @@
 name: "IP-Adapter"
 summary: "Image prompt adapter for conditioning diffusion image generation with visual references."
 category: "Media & Creative"
-resourceType: "AI Model"
+resourceType: "Library / Framework"
 aiInvolvement: "Core AI"
 url: "https://github.com/tencent-ailab/IP-Adapter"
 repository: "https://github.com/tencent-ailab/IP-Adapter"
