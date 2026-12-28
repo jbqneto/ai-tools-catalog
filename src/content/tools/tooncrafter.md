@@ -2,7 +2,7 @@
 name: "ToonCrafter"
 summary: "Generative cartoon interpolation between illustrated keyframes, with optional sketch guidance."
 category: "Media & Creative"
-resourceType: "AI Model"
+resourceType: "Library / Framework"
 aiInvolvement: "Core AI"
 url: "https://github.com/Doubiiu/ToonCrafter"
 repository: "https://github.com/Doubiiu/ToonCrafter"
